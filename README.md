@@ -1,2 +1,12 @@
-# cloud-security-scanner
-Python project to simulate AWS S3 cloud security scanning.
+# Cloud Security Scanner
+
+This project simulates an AWS S3 security scanner using Python.
+
+## Features
+- Detects public buckets
+- Checks encryption status
+- Simulates cloud security monitoring
+
+## Technologies Used
+- Python
+- AWS S3 Concepts
